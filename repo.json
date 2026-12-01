@@ -1,0 +1,78 @@
+{
+  "repo": "HP-ProDesk-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "HP ProDesk",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP ProDesk (8 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "hp",
+    "prodesk"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/HP/ProDesk/ProDesk 400 G1 SFF",
+      "slug": "hp-prodesk-400-g1-efi",
+      "title_en": "HP ProDesk 400 G1",
+      "folder": "HP-ProDesk-400-G1",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/HP/ProDesk/ProDesk 400 G2 MINI",
+      "slug": "hp-prodesk-400-g2-efi",
+      "title_en": "HP ProDesk 400 G2",
+      "folder": "HP-ProDesk-400-G2",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/HP/ProDesk/ProDesk 400 G3 DM",
+      "slug": "hp-prodesk-400-g3-dm-efi",
+      "title_en": "HP ProDesk 400 G3 DM",
+      "folder": "HP-ProDesk-400-G3-DM",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/HP/ProDesk/ProDesk 400 G4 DM_400 G5 Desktop Mini",
+      "slug": "hp-prodesk-400-g4-dm-efi",
+      "title_en": "HP ProDesk 400 G4 G5 Desktop Mini",
+      "folder": "HP-ProDesk-400-G4-G5-Desktop-Mini",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/HP/ProDesk/ProDesk 400 G6 SFF",
+      "slug": "hp-prodesk-400-g6-sff-efi",
+      "title_en": "HP ProDesk 400 G6 SFF",
+      "folder": "HP-ProDesk-400-G6-SFF",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/HP/ProDesk/ProDesk 480 G2 MT",
+      "slug": "hp-prodesk-480-g2-efi",
+      "title_en": "HP ProDesk 480 G2",
+      "folder": "HP-ProDesk-480-G2",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/HP/ProDesk/ProDesk 600 G3 DM",
+      "slug": "hp-prodesk-600-g3-dm-efi",
+      "title_en": "HP ProDesk 600 G3 DM",
+      "folder": "HP-ProDesk-600-G3-DM",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/HP/ProDesk/ProDesk 600 G4 SFF",
+      "slug": "hp-prodesk-600-g4-sff-efi",
+      "title_en": "HP ProDesk 600 G4 SFF",
+      "folder": "HP-ProDesk-600-G4-SFF",
+      "version": "1.0.8"
+    }
+  ]
+}
