@@ -17,14 +17,14 @@
 
 ## Supported Models
 
-- **HP ProDesk 400 G1** — [EFI Download](https://github.com/ocboot/HP-ProDesk-Hackintosh-EFI/releases/download/latest/HP-ProDesk-400-G1-EFI.7z) · [Details](https://ocboot.com/hp-prodesk-400-g1-efi/)
-- **HP ProDesk 400 G2** — [EFI Download](https://github.com/ocboot/HP-ProDesk-Hackintosh-EFI/releases/download/latest/HP-ProDesk-400-G2-EFI.7z) · [Details](https://ocboot.com/hp-prodesk-400-g2-efi/)
-- **HP ProDesk 400 G3 DM** — [EFI Download](https://github.com/ocboot/HP-ProDesk-Hackintosh-EFI/releases/download/latest/HP-ProDesk-400-G3-DM-EFI.7z) · [Details](https://ocboot.com/hp-prodesk-400-g3-dm-efi/)
-- **HP ProDesk 400 G4 G5 Desktop Mini** — [EFI Download](https://github.com/ocboot/HP-ProDesk-Hackintosh-EFI/releases/download/latest/HP-ProDesk-400-G4-G5-Desktop-Mini-EFI.7z) · [Details](https://ocboot.com/hp-prodesk-400-g4-dm-efi/)
-- **HP ProDesk 400 G6 SFF** — [EFI Download](https://github.com/ocboot/HP-ProDesk-Hackintosh-EFI/releases/download/latest/HP-ProDesk-400-G6-SFF-EFI.7z) · [Details](https://ocboot.com/hp-prodesk-400-g6-sff-efi/)
-- **HP ProDesk 480 G2** — [EFI Download](https://github.com/ocboot/HP-ProDesk-Hackintosh-EFI/releases/download/latest/HP-ProDesk-480-G2-EFI.7z) · [Details](https://ocboot.com/hp-prodesk-480-g2-efi/)
-- **HP ProDesk 600 G3 DM** — [EFI Download](https://github.com/ocboot/HP-ProDesk-Hackintosh-EFI/releases/download/latest/HP-ProDesk-600-G3-DM-EFI.7z) · [Details](https://ocboot.com/hp-prodesk-600-g3-dm-efi/)
-- **HP ProDesk 600 G4 SFF** — [EFI Download](https://github.com/ocboot/HP-ProDesk-Hackintosh-EFI/releases/download/latest/HP-ProDesk-600-G4-SFF-EFI.7z) · [Details](https://ocboot.com/hp-prodesk-600-g4-sff-efi/)
+- **HP ProDesk 400 G1** — [EFI Download](https://github.com/ocboot/HP-ProDesk-Hackintosh-EFI/releases/download/latest/HP-ProDesk-400-G1-EFI.7z) · [Details](https://ocboot.com/hp-prodesk-400-g1-hackintosh-efi/)
+- **HP ProDesk 400 G2** — [EFI Download](https://github.com/ocboot/HP-ProDesk-Hackintosh-EFI/releases/download/latest/HP-ProDesk-400-G2-EFI.7z) · [Details](https://ocboot.com/hp-prodesk-400-g2-hackintosh-efi/)
+- **HP ProDesk 400 G3 DM** — [EFI Download](https://github.com/ocboot/HP-ProDesk-Hackintosh-EFI/releases/download/latest/HP-ProDesk-400-G3-DM-EFI.7z) · [Details](https://ocboot.com/hp-prodesk-400-g3-dm-hackintosh-efi/)
+- **HP ProDesk 400 G4 G5 Desktop Mini** — [EFI Download](https://github.com/ocboot/HP-ProDesk-Hackintosh-EFI/releases/download/latest/HP-ProDesk-400-G4-G5-Desktop-Mini-EFI.7z) · [Details](https://ocboot.com/hp-prodesk-400-g4-dm-hackintosh-efi/)
+- **HP ProDesk 400 G6 SFF** — [EFI Download](https://github.com/ocboot/HP-ProDesk-Hackintosh-EFI/releases/download/latest/HP-ProDesk-400-G6-SFF-EFI.7z) · [Details](https://ocboot.com/hp-prodesk-400-g6-sff-hackintosh-efi/)
+- **HP ProDesk 480 G2** — [EFI Download](https://github.com/ocboot/HP-ProDesk-Hackintosh-EFI/releases/download/latest/HP-ProDesk-480-G2-EFI.7z) · [Details](https://ocboot.com/hp-prodesk-480-g2-hackintosh-efi/)
+- **HP ProDesk 600 G3 DM** — [EFI Download](https://github.com/ocboot/HP-ProDesk-Hackintosh-EFI/releases/download/latest/HP-ProDesk-600-G3-DM-EFI.7z) · [Details](https://ocboot.com/hp-prodesk-600-g3-dm-hackintosh-efi/)
+- **HP ProDesk 600 G4 SFF** — [EFI Download](https://github.com/ocboot/HP-ProDesk-Hackintosh-EFI/releases/download/latest/HP-ProDesk-600-G4-SFF-EFI.7z) · [Details](https://ocboot.com/hp-prodesk-600-g4-sff-hackintosh-efi/)
 
 ## Installation Guide
 
